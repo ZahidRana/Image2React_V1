@@ -1,0 +1,13 @@
+{
+  "name": "image2react",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c yellow,cyan \"python -m uvicorn main:app --reload --app-dir backend --port 8000\" \"wait-on http-get://127.0.0.1:8000/api/health && npm --prefix frontend run dev\"",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "python -m uvicorn main:app --reload --app-dir backend --port 8000"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "wait-on": "^8.0.3"
+  }
+}

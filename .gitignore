@@ -1,0 +1,26 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment variables and secrets
+.env*
+
+# Frontend build output
+frontend/dist/
+
+# Generated backend artifacts
+backend/uploaded_image.png
+backend/yolo_detections.json
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
